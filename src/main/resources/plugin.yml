@@ -1,0 +1,33 @@
+name: MetoiasShowdown
+version: ${version}
+main: com.metoia.showdown.MetoiasShowdownPlugin
+api-version: "1.21"
+author: Metoia
+description: Player-created wager duels for Paper servers.
+depend:
+  - Vault
+softdepend:
+  - Essentials
+commands:
+  duel:
+    description: Opens the duel challenge menu.
+    usage: /duel [forfeit|status]
+  arena:
+    description: Manages Metoia's Showdown arenas.
+    usage: /arena <create|setspawn1|setspawn2|list|info|delete>
+permissions:
+  metoiasshowdown.duel:
+    description: Allows opening the duel menu and responding to duel requests.
+    default: true
+  metoiasshowdown.arena.create:
+    description: Allows creating arenas.
+    default: true
+  metoiasshowdown.arena.edit:
+    description: Allows setting arena spawns.
+    default: op
+  metoiasshowdown.arena.delete:
+    description: Allows deleting arenas.
+    default: op
+  metoiasshowdown.admin:
+    description: Bypasses duel command locks.
+    default: op

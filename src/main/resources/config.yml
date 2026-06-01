@@ -1,0 +1,58 @@
+duels:
+  request-expire-seconds: 60
+  block-non-duel-pvp: true
+  force-duel-pvp: true
+  minimum-forced-damage: 1.0
+  debug-damage-events: false
+  wager-presets:
+    - 0
+    - 100
+    - 250
+    - 500
+    - 1000
+    - 2500
+    - 5000
+
+arenas:
+  # Because arenas are player-built and boundary selection is reserved for a future expansion,
+  # protection applies around either registered spawn point within this radius.
+  protection-radius: 48.0
+
+messages:
+  general:
+    no-permission: "<red>You do not have permission to do that."
+    database-error: "<red>The showdown database could not complete that action."
+  duel:
+    self: "<red>You cannot duel yourself."
+    busy: "<red>One of those players is already in a duel."
+    sent: "<green>Duel request sent to <white>{player}</white> in <white>{arena}</white> for <gold>{amount}</gold>."
+    request: "<gold>{player}</gold> has challenged you to a duel in <aqua>{arena}</aqua> for <green>{amount}</green>."
+    request-missing: "<red>That duel request is no longer available."
+    challenger-offline: "<red>The challenger is no longer online."
+    declined-target: "<yellow>You declined the duel request."
+    declined-challenger: "<yellow>{player} declined your duel request."
+    no-money-self: "<red>You do not have enough money for a wager of {amount}."
+    no-money-other: "<red>{player} does not have enough money for this wager."
+    setup-invalid: "<red>That duel setup is incomplete. Please try again."
+    target-offline: "<red>That player is no longer online."
+    started: "<green>The duel has started in <white>{arena}</white>. Wager: <gold>{amount}</gold>."
+    broadcast-win: "<gold>{winner}</gold> defeated <red>{loser}</red> in <aqua>{arena}</aqua> and won <green>{amount}</green>."
+    not-in-duel: "<red>You are not currently in a duel."
+    forfeit-loser: "<yellow>You forfeited the duel. <white>{winner}</white> wins."
+    forfeit-winner: "<green>{loser} forfeited the duel."
+    protected-arena: "<red>Only active duel opponents may fight in this arena."
+    no-teleport: "<red>You cannot teleport away during a duel."
+    no-command: "<red>You cannot use commands during a duel."
+    cancelled: "<yellow>The duel was cancelled and wagers were refunded."
+  arena:
+    usage: "<yellow>Usage: /arena <create|setspawn1|setspawn2|list|info|delete> <name>"
+    created: "<green>Arena <white>{arena}</white> created. Set both spawns before using it."
+    exists: "<red>An arena named <white>{arena}</white> already exists."
+    not-found: "<red>Arena <white>{arena}</white> was not found."
+    incomplete: "<red>Arena <white>{arena}</white> needs both spawns before it can host duels."
+    spawn-set: "<green>Spawn {spawn} set for arena <white>{arena}</white>."
+    deleted: "<green>Arena <white>{arena}</white> deleted."
+    none: "<yellow>No arenas have been created yet."
+    list-header: "<aqua>Arenas ({count}):"
+    list-entry: "<gray>- <white>{arena}</white> <dark_gray>|</dark_gray> {status} <dark_gray>|</dark_gray> duels: {duels}"
+    info: "<aqua>{arena}</aqua><gray> owner={owner}, created={created}, duels={duels}, status={status}</gray>"
